@@ -1,0 +1,1 @@
+Keep in mind that the installation needs technical skills and is not for beginners.
